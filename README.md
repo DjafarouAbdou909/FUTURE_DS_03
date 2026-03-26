@@ -105,13 +105,6 @@ Based on the analysis:
 * Matplotlib
 * Missingno
 
-
-## Installation
-
-git clone https://github.com/your-username/your-repo.git
-cd your-repo
-pip install -r requirements.txt
-
 ## Future Improvements
 
 * Add machine learning models for conversion prediction
