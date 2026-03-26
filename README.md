@@ -105,14 +105,6 @@ Based on the analysis:
 * Matplotlib
 * Missingno
 
-## Future Improvements
-
-* Add machine learning models for conversion prediction
-* Perform user segmentation (clustering)
-* Analyze marketing channels
-* Build a dashboard (Power BI / Streamlit)
-
-
 ##  Author
 
 **Djafarou Abdou**
